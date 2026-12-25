@@ -1,0 +1,10 @@
+{
+  "name": "DualSync Audio",
+  "description": "Route browser tab or local audio simultaneously to multiple Bluetooth and wired speakers with independent volume boost, sync delay, and 3-band EQ.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
